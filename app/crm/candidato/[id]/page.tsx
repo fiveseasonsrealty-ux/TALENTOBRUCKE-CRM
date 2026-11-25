@@ -131,7 +131,7 @@ const { data: activities } = await db
       <main className="container" style={{ paddingTop: "32px", paddingBottom: "60px" }}>
         <div style={{ marginBottom: "28px" }}>
           <a
-            href="/crm"
+            href="/crm/candidatos"
             style={{
               color: "#0A2A52",
               textDecoration: "none",
